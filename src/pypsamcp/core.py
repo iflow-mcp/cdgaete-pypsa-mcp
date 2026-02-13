@@ -14,13 +14,10 @@ from fastmcp import FastMCP
 
 mcp = FastMCP(
     "pypsa-mcp",
-    on_duplicate_tools="error",
-    description="Create, analyze, and optimize energy system models using PyPSA",
-    dependencies=["pypsa", "pandas", "numpy"]
+    on_duplicate_tools="error"
 )
 
 MODELS = {}
-
 
 def get_model(model_id: str) -> pypsa.Network:
     """Get a model by ID from the global models dictionary."""
